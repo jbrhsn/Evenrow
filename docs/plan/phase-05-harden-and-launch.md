@@ -14,7 +14,7 @@
 - **Covers:** NFR-001
 - **Goal:** Correctness is checked every night against the real databases.
 - **Estimate:** 8 hours
-- **Learn first:** [Tests Across Two Databases](../../learnings/05-proving-and-shipping/01-evidence/tests-across-two-databases/learning.md)
+- **Learn first:** Tests Across Two Databases
 
 **Steps**
 1. Collect the type suite and all five planted errors in one job.
@@ -37,7 +37,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U28 in your own words.
+- You have written a note on U28 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -49,7 +49,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 - **Covers:** NFR-005
 - **Goal:** The performance target is met on the free host, or changed openly.
 - **Estimate:** 8 hours
-- **Learn first:** [Measuring Time And Memory](../../learnings/05-proving-and-shipping/01-evidence/measuring-time-and-memory/learning.md)
+- **Learn first:** Measuring Time And Memory
 
 **Steps**
 1. Script the 1 million row benchmark against production.
@@ -71,7 +71,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U29 in your own words.
+- You have written a note on U29 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -106,7 +106,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U30 in your own words.
+- You have written a note on U30 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -138,7 +138,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U31 in your own words.
+- You have written a note on U31 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -150,7 +150,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 - **Covers:** FR-016, NFR-009
 - **Goal:** Release 1 is public and explains itself.
 - **Estimate:** 10 hours
-- **Learn first:** [Deploying And Watching](../../learnings/05-proving-and-shipping/02-release/deploying-and-watching/learning.md), [Explaining The Project](../../learnings/05-proving-and-shipping/02-release/explaining-the-project/learning.md)
+- **Learn first:** Deploying And Watching, Explaining The Project
 
 **Steps**
 1. Write the README: problem, picture, demo link, how it works, honest limits.
@@ -175,5 +175,5 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U32 in your own words.
+- You have written a note on U32 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.

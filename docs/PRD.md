@@ -45,7 +45,7 @@ In releases 1 and 2 one account does both the engineer's and the business user's
 
 | ID | Metric | Target | Measured by | By when |
 |---|---|---|---|---|
-| SC-001 | Code written by the owner, each unit explained in their own words | 100% of units | Unit note in the learning track | Each unit |
+| SC-001 | Code written by the owner, each unit explained in their own words | 100% of units | Unit note, kept outside this repo | Each unit |
 | SC-002 | Public demo live, with README and 2-minute video | Yes | Public URL | 31 August 2027 |
 | SC-003 | First-time visitor gets from the demo's home page to the source rows of a failing week | 4 of 5 testers, under 2 minutes, unaided | Watched sessions | 31 August 2027 |
 | SC-004 | Planted errors classified correctly in the test data | 100%, with 0 false mismatches | Automated suite | Every change |
@@ -416,7 +416,6 @@ Priority maps to release: Must = release 1, Should = release 2, Could = release 
 - **Constraint:** solo builder, 15 to 20 hours a week, who writes all the code. AI may explain and review.
 - **Constraint:** the owner chose the technology in idea.md §7: Rust backend, React and TypeScript frontend, free hosting tiers.
 - **Constraint:** Databricks Free Edition does not allow commercial use, so charging anyone needs a paid workspace.
-- **Constraint:** content has no deadline; about 100 articles and 200 posts are planned, and each is published only when the build gives it a real story.
 - **Assumption:** about 14 of the weekly hours go to learning and building and about 3 to writing.
 - **Assumption:** the owner is comfortable with SQL and new to Rust, TypeScript and React (the last two confirmed).
 - **Assumption:** the interface is English only and light theme only in release 1.

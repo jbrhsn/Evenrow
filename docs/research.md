@@ -25,8 +25,3 @@ SQL Server stores `nvarchar` as UTF-16, while Databricks hashes UTF-8 bytes, so 
 | [Supabase free](https://supabase.com/docs/guides/platform/free-project-pausing) | 500 MB database; pauses after a week of low activity | Store keys, not values |
 | [GitHub Actions cron](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows) | At most every 5 minutes; can be late or dropped; [stops after 60 days](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) without activity in a public repo | Schedules need catch-up logic; avoid the top of the hour |
 | [Gemini API unpaid](https://ai.google.dev/gemini-api/terms) | Input may be reviewed by people and used to improve products | Invented data only on the unpaid tier |
-
-## Publishing
-
-- Medium: writing that is mainly AI-generated [cannot go behind the paywall](https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy), disclosed or not. Outlining and grammar tools are fine. Write the articles yourself.
-- LinkedIn: Buffer's study of over 2 million posts links [2 to 5 posts a week](https://buffer.com/resources/how-often-to-post-on-linkedin/) with better reach per post than one a week. It shows correlation, not cause.

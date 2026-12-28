@@ -14,7 +14,7 @@
 - **Covers:** FR-015, SCR-03
 - **Goal:** Home shows problems first.
 - **Estimate:** 8 hours
-- **Learn first:** [Loading Data Behind An Interface](../../learnings/03-typescript-and-react/02-the-screens/loading-data-behind-an-interface/learning.md)
+- **Learn first:** Loading Data Behind An Interface
 
 **Steps**
 1. Set up TanStack Query over the interface.
@@ -35,7 +35,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U07 in your own words.
+- You have written a note on U07 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -74,7 +74,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U08 in your own words.
+- You have written a note on U08 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -86,7 +86,7 @@ pnpm --dir development/web check
 - **Covers:** FR-012, FR-013, FR-016, SCR-10, SCR-11
 - **Goal:** From a red week to its rows in one press.
 - **Estimate:** 12 hours
-- **Learn first:** [Testing What Users See](../../learnings/03-typescript-and-react/02-the-screens/testing-what-users-see/learning.md)
+- **Learn first:** Testing What Users See
 
 **Steps**
 1. Build the drill-through page with the highlight and its notices.
@@ -114,7 +114,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U09 in your own words.
+- You have written a note on U09 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -126,7 +126,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 - **Covers:** FR-002, FR-003, FR-004, SCR-04, SCR-05
 - **Goal:** Adding a connection explains every failure.
 - **Estimate:** 8 hours
-- **Learn first:** [Forms And Validation](../../learnings/03-typescript-and-react/02-the-screens/forms-and-validation/learning.md)
+- **Learn first:** Forms And Validation
 
 **Steps**
 1. Build the list with the blocked delete.
@@ -150,7 +150,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U10 in your own words.
+- You have written a note on U10 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -187,7 +187,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U11 in your own words.
+- You have written a note on U11 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -221,7 +221,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U12 in your own words.
+- You have written a note on U12 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -255,5 +255,5 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U13 in your own words.
+- You have written a note on U13 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.

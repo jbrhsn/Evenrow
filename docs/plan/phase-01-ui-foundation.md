@@ -14,7 +14,7 @@
 - **Covers:** NFR-009
 - **Goal:** A push to the repository checks the web app and publishes it to a preview address.
 - **Estimate:** 8 hours
-- **Learn first:** [JavaScript And TypeScript Basics](../../learnings/03-typescript-and-react/01-the-language/javascript-and-typescript-basics/learning.md)
+- **Learn first:** JavaScript And TypeScript Basics
 
 **Steps**
 1. Install pnpm; create the Vite React TypeScript app in `development/web` with strict types.
@@ -38,7 +38,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U01 in your own words.
+- You have written a note on U01 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -50,7 +50,7 @@ pnpm --dir development/web check
 - **Covers:** FR-002, FR-003
 - **Goal:** A Rust command reads the same small table from Azure SQL and from Databricks.
 - **Estimate:** 14 hours
-- **Learn first:** [A Small Command-Line Tool](../../learnings/02-rust-foundations/01-first-programs/a-small-command-line-tool/learning.md), [Ownership And Borrowing](../../learnings/02-rust-foundations/01-first-programs/ownership-and-borrowing/learning.md)
+- **Learn first:** A Small Command-Line Tool, Ownership And Borrowing
 
 **Steps**
 1. Install Rust; create the crate in `development/api` with `src/bin/parity.rs`.
@@ -78,7 +78,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U02 in your own words.
+- You have written a note on U02 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -90,7 +90,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 - **Covers:** NFR-001
 - **Goal:** Every supported type gives the same SHA-256 on both databases.
 - **Estimate:** 16 hours
-- **Learn first:** [Same Text From Both Engines](../../learnings/01-sql-across-two-engines/01-agreeing-on-values/same-text-from-both-engines/learning.md), [Hashes That Agree](../../learnings/01-sql-across-two-engines/01-agreeing-on-values/hashes-that-agree/learning.md), [Modelling With Enums And Errors](../../learnings/02-rust-foundations/01-first-programs/modelling-with-enums-and-errors/learning.md)
+- **Learn first:** Same Text From Both Engines, Hashes That Agree, Modelling With Enums And Errors
 
 **Steps**
 1. Write the text form of each type as SQL for both databases (SPEC §8.1).
@@ -116,7 +116,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U03 in your own words.
+- You have written a note on U03 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -128,7 +128,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 - **Covers:** NFR-001, NFR-005
 - **Goal:** Bucket hashing finds planted changes, with and without a tolerance, and its cost is known.
 - **Estimate:** 12 hours
-- **Learn first:** [Finding Differences With Buckets](../../learnings/01-sql-across-two-engines/01-agreeing-on-values/finding-differences-with-buckets/learning.md)
+- **Learn first:** Finding Differences With Buckets
 
 **Steps**
 1. Seed 1 million rows on each side with 1,000 planted changes.
@@ -155,7 +155,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U04 in your own words.
+- You have written a note on U04 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -167,7 +167,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 - **Covers:** NFR-007, SCR-03
 - **Goal:** The app frame looks like the mockup and the even row works by keyboard and screen reader.
 - **Estimate:** 12 hours
-- **Learn first:** [React Components And State](../../learnings/03-typescript-and-react/02-the-screens/react-components-and-state/learning.md), [Styling From Tokens](../../learnings/03-typescript-and-react/02-the-screens/styling-from-tokens/learning.md)
+- **Learn first:** React Components And State, Styling From Tokens
 
 **Steps**
 1. Put the uiux.md §7 tokens into the Tailwind theme; serve Figtree from the app.
@@ -193,7 +193,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U05 in your own words.
+- You have written a note on U05 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -205,7 +205,7 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 - **Covers:** FR-016, SCR-01
 - **Goal:** A visitor opens the site and starts the demo, with no server involved.
 - **Estimate:** 12 hours
-- **Learn first:** [Types That Describe States](../../learnings/03-typescript-and-react/01-the-language/types-that-describe-states/learning.md)
+- **Learn first:** Types That Describe States
 
 **Steps**
 1. Write the types and functions of the client data interface (SPEC §7).
@@ -233,5 +233,5 @@ pnpm --dir development/web check && pnpm --dir development/web e2e
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U06 in your own words.
+- You have written a note on U06 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.

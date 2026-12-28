@@ -40,7 +40,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U19 in your own words.
+- You have written a note on U19 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -52,7 +52,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 - **Covers:** FR-007, FR-008, NFR-001, NFR-003
 - **Goal:** Every rule gives the same meaning in both SQL dialects, and nothing a user types becomes SQL.
 - **Estimate:** 16 hours
-- **Learn first:** [Building SQL Safely](../../learnings/04-a-rust-service/02-handling-danger/building-sql-safely/learning.md)
+- **Learn first:** Building SQL Safely
 
 **Steps**
 1. Write the builder: quoted names from the catalog, values as parameters, one SELECT.
@@ -82,7 +82,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U20 in your own words.
+- You have written a note on U20 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -94,7 +94,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 - **Covers:** FR-010, NFR-002, NFR-008
 - **Goal:** A run can be started, followed, cancelled and interrupted, and never ends as a false pass.
 - **Estimate:** 14 hours
-- **Learn first:** [Background Runs That Recover](../../learnings/04-a-rust-service/02-handling-danger/background-runs-that-recover/learning.md)
+- **Learn first:** Background Runs That Recover
 
 **Steps**
 1. Add the runs table with one active run per flow.
@@ -121,7 +121,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U21 in your own words.
+- You have written a note on U21 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -133,7 +133,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 - **Covers:** FR-006, FR-008, FR-009, FR-011
 - **Goal:** Weekly, daily and monthly totals are compared correctly.
 - **Estimate:** 12 hours
-- **Learn first:** [Period Totals In Two Dialects](../../learnings/01-sql-across-two-engines/02-agreeing-on-periods/period-totals-in-two-dialects/learning.md)
+- **Learn first:** Period Totals In Two Dialects
 
 **Steps**
 1. Write the period query for both databases.
@@ -165,7 +165,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U22 in your own words.
+- You have written a note on U22 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -203,7 +203,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U23 in your own words.
+- You have written a note on U23 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -244,7 +244,7 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U24 in your own words.
+- You have written a note on U24 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -281,7 +281,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U25 in your own words.
+- You have written a note on U25 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -314,7 +314,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U26 in your own words.
+- You have written a note on U26 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -348,5 +348,5 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U27 in your own words.
+- You have written a note on U27 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.

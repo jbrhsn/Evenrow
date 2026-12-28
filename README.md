@@ -81,7 +81,7 @@ Not planned: other databases, multi-table joins, fuzzy matching, or repairing da
 
 ## A project built to learn
 
-I am writing all of the code by hand to learn Rust, TypeScript and React. The [learning track](learnings/study-order.md) is ordered by what each step of the build needs, and the [build log](learnings/build-log.md) will record what went wrong as well as what worked.
+I am writing all of the code by hand to learn Rust, TypeScript and React.
 
 ## Find your way around
 
@@ -104,6 +104,4 @@ I am writing all of the code by hand to learn Rust, TypeScript and React. The [l
   - [Technical spec](docs/SPEC.md): how it is built
   - [Development plan](docs/plan/README.md): phases, units and what is ready next
 - [`development/`](development/): all source code, one folder per app.
-- [`learnings/`](learnings/): the learning track for this project.
-- [`content-creation/`](content-creation/): posts and articles about the project.
 <!-- /spec-plan:layout -->

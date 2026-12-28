@@ -82,8 +82,6 @@ development/
     migrations/            SQLx migrations
     tests/                 integration tests
   seed/                    scripts that fill both databases with the test data
-learnings/                 learning track
-content-creation/          articles and posts
 .github/workflows/         CI, one job per app
 ```
 

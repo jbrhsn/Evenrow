@@ -35,7 +35,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U33 in your own words.
+- You have written a note on U33 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -66,7 +66,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U34 in your own words.
+- You have written a note on U34 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -102,7 +102,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U35 in your own words.
+- You have written a note on U35 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -138,7 +138,7 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U36 in your own words.
+- You have written a note on U36 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -170,7 +170,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U37 in your own words.
+- You have written a note on U37 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -201,5 +201,5 @@ pnpm --dir development/web check
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U38 in your own words.
+- You have written a note on U38 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.

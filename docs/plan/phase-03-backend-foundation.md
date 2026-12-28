@@ -14,7 +14,7 @@
 - **Covers:** NFR-009
 - **Goal:** Merging to main puts a healthy Rust service online.
 - **Estimate:** 14 hours
-- **Learn first:** [Async Without Surprises](../../learnings/02-rust-foundations/02-bigger-programs/async-without-surprises/learning.md), [HTTP Endpoints With Axum](../../learnings/04-a-rust-service/01-requests-and-data/http-endpoints-with-axum/learning.md), [PostgreSQL With SQLx](../../learnings/04-a-rust-service/01-requests-and-data/postgresql-with-sqlx/learning.md)
+- **Learn first:** Async Without Surprises, HTTP Endpoints With Axum, PostgreSQL With SQLx
 
 **Steps**
 1. Add Axum with `/api/health`, configuration and structured logs.
@@ -42,7 +42,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U14 in your own words.
+- You have written a note on U14 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -54,7 +54,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 - **Covers:** FR-001, NFR-004
 - **Goal:** Each user has a private workspace.
 - **Estimate:** 12 hours
-- **Learn first:** [Login Checks And Ownership](../../learnings/04-a-rust-service/01-requests-and-data/login-checks-and-ownership/learning.md)
+- **Learn first:** Login Checks And Ownership
 
 **Steps**
 1. Connect sign up and log in to Supabase Auth.
@@ -79,7 +79,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U15 in your own words.
+- You have written a note on U15 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -91,7 +91,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 - **Covers:** FR-002, FR-004, NFR-003, NFR-008
 - **Goal:** A SQL Server connection can be tested and saved, and its password never comes back.
 - **Estimate:** 12 hours
-- **Learn first:** [Traits For Swappable Drivers](../../learnings/02-rust-foundations/02-bigger-programs/traits-for-swappable-drivers/learning.md), [Keeping Secrets](../../learnings/04-a-rust-service/02-handling-danger/keeping-secrets/learning.md)
+- **Learn first:** Traits For Swappable Drivers, Keeping Secrets
 
 **Steps**
 1. Define the Warehouse trait; move the spike's SQL Server code behind it.
@@ -121,7 +121,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U16 in your own words.
+- You have written a note on U16 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -156,7 +156,7 @@ cargo fmt --manifest-path development/api/Cargo.toml --check && cargo clippy --m
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U17 in your own words.
+- You have written a note on U17 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
 
 ---
@@ -191,5 +191,5 @@ cargo test --manifest-path development/api/Cargo.toml -- --ignored
 
 **Done when**
 - All tests above pass and verify is green.
-- `learnings/build-log.md` has an entry for U18 in your own words.
+- You have written a note on U18 in your own words (kept outside this repo).
 - Status set to `done` and `check_plan.py --write` run.
