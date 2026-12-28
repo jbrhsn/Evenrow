@@ -7,3 +7,6 @@ dist/
 target/
 playwright-report/
 test-results/
+
+# Personal learning and content plans, kept out of Git
+/docs/learning.md
