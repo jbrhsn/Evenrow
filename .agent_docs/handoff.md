@@ -79,5 +79,5 @@ _No prior session._
 ### Open Items
 
 - [ ] Start U01 (study 'JavaScript And TypeScript Basics' first) or U02 (install Rust, create the Azure SQL and Databricks accounts). Rust and pnpm are not installed.
-- [ ] Before the first push: decide whether to hide the author email in the commits (GitHub no-reply address), and choose a licence (MIT suggested). No GitHub repo or remote exists yet.
+- [ ] Choose a licence (MIT suggested). The repo is already pushed to github.com/jbrhsn/Evenrow (origin/main at 9afbefe), so the author email is in the published commits; decide whether to use a GitHub no-reply address from now on. The 2026-12-28 commits are local, not pushed.
 - [ ] Open PRD questions: Q-001 service principals on Databricks Free Edition, Q-002 paid hosting for release 2, Q-003 history by count or days, Q-004 is the name Evenrow free to use.
